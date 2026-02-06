@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project-1</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="utils.js" defer></script>
+</head>
+<body>
+    <div id="container">
+        <div id="normalizer" class="inner">
+            <h2>normalizeWhitespace</h2>
+            <p>clean a text with extra spaces.</p>
+            <label for="norm_string">Try:</label>
+            <input type="text" name="norm_string" id="norm_string">
+            <input type="submit" value="normalize" class="normalize" id="id1">
+            <div class="result">
+                <p id="output"></p>
+                <p id="error"></p>
+            </div>
+        </div>
+
+        <div id="snake_case" class="inner">
+            <h2>to_snake_case</h2>
+            <p>Converts a text with extra spaces or dashes to snake_case.</p>
+            <label for="snk_string">Try:</label>
+            <input type="text" name="snk_string" id="snk_string">
+            <input type="submit" value="convert" class="to_snake" id="id2">
+            <div class="case_result">
+                <p id="case_output"></p>
+                <p id="case_error"></p>
+            </div>
+        </div>
+
+        <div id="validate" class="inner">
+            <h2>validate email</h2>
+            <p>Check if an email is valid or not.</p>
+            <label for="val_email">Try:</label>
+            <input type="text" name="val_email" id="val_email">
+            <input type="submit" value="check" class="val_email" id="id3">
+            <div class="val_result">
+                <p id="val_output"></p>
+                <p id="val_error"></p>
+            </div>
+        </div>
+
+        <div id="dup_remover" class="inner">
+            <h2>remove Duplicates</h2>
+            <p>Remove duplicate values from an array.</p>
+            <label for="remv_dup">Try:</label>
+            <input type="text" name="remv_dup" id="remv_dup">
+            <input type="submit" value="remove" class="rem_dup" id="id4">
+
+            <div class="remv_dup_result">
+                <p id="rd_output"></p>
+                <p id="rd_error"></p>
+            </div>
+        </div>
+
+        <div id="flatten" class="inner">
+            <h2>Flatten Array</h2>
+            <p>Flatten nested array.</p>
+            <label for="flatten_ar">Try:</label>
+            <input type="text" name="flatten_ar" id="flatten_ar">
+            <input type="submit" value="flatten" class="flatten" id="id5">
+            <div class="flatten_ar_result">
+                <p id="fa_result"></p>
+                <p id="fa_error"></p>
+            </div>
+        </div>
+
+        <div id="arraystats" class="inner">
+            <h2>Calculate Array Statistics</h2>
+            <p>Calculates min, max, and average of numbers.</p>
+            <label for="arr_stat">Try:</label>
+            <input type="text" name="arraystats" id="arr_stat">
+            <input type="submit" value="Calculate" class="ar_stat" id="id6">
+            <div class="arr_result">
+                <p id="arr_result"></p>
+                <p id="arr_error"></p>
+            </div>
+        </div>
+
+        <div id="clamp" class="inner">
+            <h2>clampNumber</h2>
+            <p>Clamp number to range</p>
+            <div class="inner1">
+                <label for="value">value:</label>
+                <input type="number" name="value" id="value">
+            </div>
+            
+            <div class="inner1">
+                <label for="min">min:  </label>
+                <input type="number" name="min" id="min">
+            </div>
+            
+            <div class="inner1">
+                <label for="max">max:</label>
+                <input type="number" name="max" id="max">
+            </div>
+            
+            <input type="submit" value="clamp" id="clamper" class="inner3" id="id7">
+            
+            <div class="clamp_output">
+                <p id="clamp_result"></p>
+                <p id="clamp_error"></p>
+            </div>
+        </div>
+
+
+        <div id="range" class="inner">
+            <h2>generateRange</h2>
+            <p>Generate number range</p>
+            <div class="inner2">
+                <label for="value">start:</label>
+                <input type="number" name="start" id="start">
+            </div>
+            <div class="inner2">
+                <label for="min">end: </label>
+                <input type="number" name="end" id="end">
+            </div>
+            <div class="inner2">
+                <label for="step">step:</label>
+                <input type="number" name="step" id="step">  
+            </div>
+            <input type="submit" value="generate" id="generate" class="inner3" id="id8">
+            
+            <div class="range_output">
+                <p id="range_result"></p>
+                <p id="range_error"></p>
+            </div>
+        </div>
+
+    </div>
+    
+</body>
+</html>
